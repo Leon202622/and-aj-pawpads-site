@@ -1,0 +1,53 @@
+:root {
+  --jacquard-white: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.3' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 14 C104 30 104 48 90 64 C76 48 76 30 90 14Z'/%3E%3Cpath d='M90 166 C104 150 104 132 90 116 C76 132 76 150 90 166Z'/%3E%3Cpath d='M14 90 C30 76 48 76 64 90 C48 104 30 104 14 90Z'/%3E%3Cpath d='M166 90 C150 76 132 76 116 90 C132 104 150 104 166 90Z'/%3E%3Cpath d='M90 58 C112 70 126 78 138 90 C126 102 112 110 90 122 C68 110 54 102 42 90 C54 78 68 70 90 58Z'/%3E%3Cpath d='M56 56 C70 64 80 74 90 90 C100 74 110 64 124 56'/%3E%3Cpath d='M56 124 C70 116 80 106 90 90 C100 106 110 116 124 124'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.14'%3E%3Ccircle cx='90' cy='90' r='7'/%3E%3Ccircle cx='90' cy='14' r='3'/%3E%3Ccircle cx='90' cy='166' r='3'/%3E%3Ccircle cx='14' cy='90' r='3'/%3E%3Ccircle cx='166' cy='90' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  --jacquard: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%233c5f64' stroke-opacity='.12' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 14 C104 30 104 48 90 64 C76 48 76 30 90 14Z'/%3E%3Cpath d='M90 166 C104 150 104 132 90 116 C76 132 76 150 90 166Z'/%3E%3Cpath d='M14 90 C30 76 48 76 64 90 C48 104 30 104 14 90Z'/%3E%3Cpath d='M166 90 C150 76 132 76 116 90 C132 104 150 104 166 90Z'/%3E%3Cpath d='M90 58 C112 70 126 78 138 90 C126 102 112 110 90 122 C68 110 54 102 42 90 C54 78 68 70 90 58Z'/%3E%3Cpath d='M56 56 C70 64 80 74 90 90 C100 74 110 64 124 56'/%3E%3Cpath d='M56 124 C70 116 80 106 90 90 C100 106 110 116 124 124'/%3E%3C/g%3E%3Cg fill='%233c5f64' fill-opacity='.06'%3E%3Ccircle cx='90' cy='90' r='7'/%3E%3Ccircle cx='90' cy='14' r='3'/%3E%3Ccircle cx='90' cy='166' r='3'/%3E%3Ccircle cx='14' cy='90' r='3'/%3E%3Ccircle cx='166' cy='90' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+body{margin:0;padding-left:14px;position:relative;background:#faf6ed;color:#334e4c;text-align:center;font:16px/2 "Yu Mincho",serif}
+body:before,body:after{content:"";position:absolute;inset:0;pointer-events:none}
+body:before{background:var(--jacquard) center/118px;opacity:.42;z-index:-1}
+body:after{width:12px;background:#537675 var(--jacquard-white) center/30px;border-right:2px solid #be9d68}
+a{color:inherit;text-underline-offset:5px}
+nav{display:flex;justify-content:center;gap:5vw;padding:20px 0;border-bottom:1px solid #bda47e77}
+nav a,.cta,.grid a{text-decoration:none}
+header,section{padding:clamp(44px,6vw,90px) 5%}
+.portrait,#mat,.grid{display:grid;align-items:center;margin:auto}
+.portrait{grid-template-columns:23% 34% 23%;justify-content:space-between;max-width:980px;margin-bottom:32px}
+img{display:block;width:100%;object-fit:cover}
+h1{margin:0}
+h1 img,#mat img{border-radius:50%;aspect-ratio:1;outline:1px solid #b19360;outline-offset:7px}
+.portrait>img{aspect-ratio:3/4;border-radius:50% 50% 4px 4px;box-shadow:0 12px 30px #56392120}
+.portrait>img:first-child{transform:rotate(-6deg)}
+.portrait>img:last-child{transform:rotate(6deg)}
+strong,footer{letter-spacing:.24em;font:12px Georgia;color:#795934}
+h2,h3{font-weight:500;line-height:1.6;letter-spacing:.05em;margin:14px auto;font-size:clamp(20px,2.5vw,32px)}
+p{margin:18px auto}
+.cta{display:inline-block;padding:12px 28px;border-radius:40px;background:#345854;color:white;margin-top:10px}
+.cta:hover{background:#72504b}
+#mat{grid-template-columns:1fr 1fr;background:color-mix(in srgb,var(--tone,#b6a2cf) 32%,#f9f3ea);transition:background-color .35s;padding-inline:max(5%,(100% - 1060px)/2)}
+#mat img{width:85%;max-width:430px;margin:32px auto 12px}
+em{font:italic clamp(30px,4vw,55px) Georgia;color:#775453}
+output{display:block;font-size:21px}
+button{background:radial-gradient(circle,var(--tone) 46%,#997e68 48%,transparent 51%);border:0;width:48px;height:48px;border-radius:50%;cursor:pointer;margin:5px}
+[aria-pressed=true]{box-shadow:inset 0 0 0 2px #345854}
+#jump{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;margin:32px auto}
+article{max-width:1060px;margin:30px auto;padding:24px 0;border-top:1px solid #bda47e}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 2%;align-items:start;text-align:left;line-height:1.6}
+.grid img{aspect-ratio:1;border-radius:45% 45% 0 0;margin-bottom:14px}
+.grid a:hover{text-decoration:underline}
+small{display:block;color:#685448}
+#cape{border:1px solid #bda47e;padding:45px}
+#instagram{background:#eadcd5}
+footer{background:#345854;color:white;padding:40px}
+footer img{width:98px;margin:0 auto 20px}
+@media(max-width:760px){
+body{font-size:14px}
+nav{font-size:13px;gap:4vw}
+.portrait{display:block}
+.portrait>img{display:none}
+h1{width:70%;max-width:260px;margin:auto}
+#mat{grid-template-columns:100%;gap:14px}
+#mat img{max-width:280px;margin-top:20px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 4%}
+}
+@media(prefers-reduced-motion:reduce){#mat{transition:none}}
